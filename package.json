@@ -4,7 +4,8 @@
   "description": "todo rest apis",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js"
+    "build": "node init && npm i && npm build",
+    "start": "node init && nodemon index.js"
   },
   "author": "shubham",
   "license": "ISC",
